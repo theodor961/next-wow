@@ -1,0 +1,19 @@
+{
+  "name": "next-wow-monorepo",
+  "private": true,
+  "scripts": {
+    "build": "pnpm -r run build",
+    "dev:docs": "pnpm --filter docs dev",
+    "build:pkg": "pnpm --filter next-wow build",
+    "build:docs": "pnpm build:pkg && pnpm --filter docs build"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "packageManager": "pnpm@10.27.0",
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  }
+}

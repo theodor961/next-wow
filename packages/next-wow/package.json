@@ -1,0 +1,60 @@
+{
+  "name": "next-wow",
+  "version": "0.1.0",
+  "description": "Scroll-triggered Animate.css animations for React and Next.js (WOW.js reborn)",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./styles.css": "./dist/styles/next-wow.css"
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "scripts": {
+    "build": "tsup && node ./scripts/copy-styles.mjs",
+    "dev": "tsup --watch",
+    "prepublishOnly": "pnpm run build"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "dependencies": {
+    "animate.css": "^4.1.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "react": "^19.0.0",
+    "tsup": "^8.4.0",
+    "typescript": "^5.8.0"
+  },
+  "keywords": [
+    "react",
+    "nextjs",
+    "animation",
+    "scroll",
+    "wow.js",
+    "animate.css",
+    "intersection-observer"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/flyeventsdubai-dev/next-wow.git",
+    "directory": "packages/next-wow"
+  },
+  "homepage": "https://flyeventsdubai-dev.github.io/next-wow/",
+  "bugs": {
+    "url": "https://github.com/flyeventsdubai-dev/next-wow/issues"
+  }
+}

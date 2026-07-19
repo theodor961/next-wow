@@ -1,0 +1,21 @@
+@import "animate.css";
+
+/* Hide elements by default — no JS needed */
+.wow {
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* When animated, make visible */
+.wow.animate__animated {
+  opacity: 1;
+  visibility: visible;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wow {
+    opacity: 1 !important;
+    visibility: visible !important;
+    animation: none !important;
+  }
+}
