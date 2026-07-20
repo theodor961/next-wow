@@ -271,22 +271,36 @@ body::before {
   border-radius: 999px;
 }
 
-.github-link {
+.icon-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.42rem 0.75rem;
   font-size: 0.85rem;
   font-weight: 700;
   color: var(--text);
   text-decoration: none;
-  padding: 0.42rem 0.8rem;
   border: 1px solid var(--border);
   border-radius: 10px;
   background: var(--ghost-bg);
   transition: 160ms ease;
 }
 
-.github-link:hover {
+.icon-link:hover {
   color: var(--text);
   border-color: var(--border-bright);
   transform: translateY(-1px);
+}
+
+.icon-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.icon-link svg {
+  display: block;
+  flex-shrink: 0;
 }
 
 .main {
@@ -393,6 +407,7 @@ body::before {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 0.45rem;
   font-family: inherit;
   font-size: 0.95rem;
   font-weight: 600;
@@ -402,6 +417,11 @@ body::before {
   cursor: pointer;
   text-decoration: none;
   transition: 180ms ease;
+}
+
+.btn svg {
+  display: block;
+  flex-shrink: 0;
 }
 
 .btn.primary {

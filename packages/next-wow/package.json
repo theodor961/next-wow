@@ -1,6 +1,6 @@
 {
   "name": "next-wow",
-  "version": "0.1.2",
+  "version": "0.1.0",
   "description": "Scroll-triggered Animate.css animations for React and Next.js (WOW.js reborn)",
   "license": "MIT",
   "type": "module",
