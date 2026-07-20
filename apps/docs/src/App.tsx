@@ -42,7 +42,7 @@ export default function App() {
           <ThemeToggle />
           <a
             className="github-link"
-            href="https://github.com/flyeventsdubai-dev/next-wow"
+            href="https://github.com/theodor961/next-wow"
             target="_blank"
             rel="noreferrer"
           >

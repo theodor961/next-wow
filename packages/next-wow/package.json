@@ -1,6 +1,6 @@
 {
   "name": "next-wow",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Scroll-triggered Animate.css animations for React and Next.js (WOW.js reborn)",
   "license": "MIT",
   "type": "module",
@@ -50,11 +50,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/flyeventsdubai-dev/next-wow.git",
+    "url": "https://github.com/theodor961/next-wow.git",
     "directory": "packages/next-wow"
   },
-  "homepage": "https://flyeventsdubai-dev.github.io/next-wow/",
+  "homepage": "https://theodor961.github.io/next-wow/",
   "bugs": {
-    "url": "https://github.com/flyeventsdubai-dev/next-wow/issues"
+    "url": "https://github.com/theodor961/next-wow/issues"
   }
 }

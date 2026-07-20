@@ -1,7 +1,7 @@
 # next-wow
 
 [![npm](https://img.shields.io/npm/v/next-wow.svg)](https://www.npmjs.com/package/next-wow)
-[![docs](https://img.shields.io/badge/docs-GitHub%20Pages-3d9cf0)](https://flyeventsdubai-dev.github.io/next-wow/)
+[![docs](https://img.shields.io/badge/docs-GitHub%20Pages-3d9cf0)](https://theodor961.github.io/next-wow/)
 
 Modern scroll-triggered animations for React and Next.js — WOW.js reborn with IntersectionObserver and Animate.css v4.
 
@@ -46,7 +46,7 @@ pnpm dev:docs
 
 ## Docs
 
-https://flyeventsdubai-dev.github.io/next-wow/
+https://theodor961.github.io/next-wow/
 
 ## License
 
